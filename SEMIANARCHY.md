@@ -67,11 +67,11 @@ intentional permanent staff mute is still honoured, but community votes use the
 configured temporary mute. Separately linked alternate identities require
 separate votes; there is no attempt to identify a human across accounts.
 
-Public vote-mute reminders and the successful/failed result are mirrored once per
-game broadcast into DiscordSRV's existing main server-chat channel. Private vote
-confirmations are not relayed. The same language messages supply both outputs;
-Minecraft colour codes are stripped, line breaks are retained and Discord
-formatting is escaped. Mention notifications are disabled for these notices.
+Public vote-mute reminders and results go to DiscordSRV's main server-chat
+channel. Set `vote-mute.announce-success-in-game: false` when EssentialsX already
+announces the mute in Minecraft chat. VoteBan still posts the result in Discord.
+Private vote confirmations stay in Minecraft. Discord notices preserve line
+breaks, strip Minecraft colours, escape formatting and never notify mentions.
 Sending uses the existing bot asynchronously; disconnected/misconfigured Discord
 or a failed send is logged without interrupting the in-game vote. There is no new
 plugin, credential, channel setting, listener or scheduler.
