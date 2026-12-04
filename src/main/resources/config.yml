@@ -87,6 +87,7 @@ vote-mute:
    automatically-add-vote: true # The player that starts the vote, automatically votes
 
    mute-cmd: 'mute %player%' # This is the command to execute when a successful vote occurs
+   announce-success-in-game: true # Set false if the mute command already announces the result in game.
    
    decision:
      instant: false # This means the vote will instantly end once the minimum votes have been reached (rather than continuing until timer ends)
